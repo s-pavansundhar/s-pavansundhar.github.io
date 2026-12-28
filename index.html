@@ -2,19 +2,110 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My GitHub Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S Pavan Sundhar | Portfolio</title>
   <style>
-    body { font-family: Arial, sans-serif; max-width: 700px; margin: 50px auto; line-height: 1.6; }
-    a { color: #0969da; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      max-width: 760px;
+      margin: 50px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #1f2328;
+      background-color: #ffffff;
+    }
+    header {
+      border-bottom: 1px solid #d0d7de;
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+    }
+    h1 {
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #656d76;
+      margin-top: 0;
+    }
+    .project-card {
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+    }
+    .project-card h3 {
+      margin-top: 0;
+      margin-bottom: 6px;
+    }
+    .role-tag {
+      display: inline-block;
+      font-size: 0.85em;
+      color: #656d76;
+      margin-bottom: 8px;
+    }
+    a {
+      color: #0969da;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid #d0d7de;
+      font-size: 0.9em;
+      color: #656d76;
+    }
   </style>
 </head>
 <body>
-  <h1>Hi, I'm [Your Name]</h1>
-  <p>Welcome to my projects page. Here are a few repositories I built:</p>
-  <ul>
-    <li><a href="https://github.com">Project 1 Name</a> – Short description</li>
-    <li><a href="https://github.com">Project 2 Name</a> – Short description</li>
-  </ul>
+
+  <header>
+    <h1>Hi, I'm S Pavan Sundhar</h1>
+    <p class="subtitle">Electronics &amp; Communication Engineering | Embedded Systems &amp; Software Projects</p>
+    <p>
+      <a href="https://github.com/s-pavansundhar" target="_blank">View My GitHub Profile &rarr;</a>
+    </p>
+  </header>
+
+  <main>
+    <h2>Featured Projects</h2>
+
+    <div class="project-card">
+      <h3><a href="https://github.com" target="_blank">ESP32 FreeRTOS Multitasking Visualisation System</a></h3>
+      <span class="role-tag">Author &bull; ESP32 / Arduino C++ &bull; FreeRTOS</span>
+      <p>Demonstrates concurrent task scheduling on an ESP32 using FreeRTOS without blocking delays (<code>vTaskDelay</code>). Runs three independent tasks across different priorities and intervals: two LED blink tasks (GPIO 2 and GPIO 4) and a periodic Serial Monitor status task, verified in Wokwi simulation.</p>
+    </div>
+
+    <div class="project-card">
+      <h3><a href="https://github.com" target="_blank">STM32 Blue Pill Push Button Controlled LED</a></h3>
+      <span class="role-tag">Author &bull; STM32F103C8T6 &bull; Embedded C / C++</span>
+      <p>Interfaces a push button (PB0 with internal pull-up) and an LED (PA1) with an STM32 Blue Pill microcontroller using basic polling GPIO input and output, complete with circuit wiring documentation.</p>
+    </div>
+
+    <div class="project-card">
+      <h3><a href="https://github.com" target="_blank">Solar Power Bank</a></h3>
+      <span class="role-tag">Author &bull; Electronics &amp; Power Systems</span>
+      <p>A portable solar charging and battery storage system designed to harvest solar energy and regulate output power for charging electronic devices.</p>
+    </div>
+
+    <div class="project-card">
+      <h3><a href="https://github.com" target="_blank">Online Examination and Quiz Management System</a></h3>
+      <span class="role-tag">Collaborator &bull; C (C11) &bull; Evaluation &amp; Result Module</span>
+      <p>A modular command-line quiz and examination system built in C. Implemented the evaluation and result module (<code>evaluation.h</code>, <code>evaluation.c</code>), handling answer checking, pointer-based score calculation, formatted scorecards, and saved-results table viewing.</p>
+    </div>
+
+    <div class="project-card">
+      <h3><a href="https://github.com" target="_blank">Library Seats Management System</a></h3>
+      <span class="role-tag">Collaborator &bull; Team Project</span>
+      <p>A collaborative project for managing and tracking library seat availability and bookings.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Hosted on GitHub Pages &bull; <a href="https://github.io">s-pavansundhar.github.io</a></p>
+  </footer>
+
 </body>
 </html>
